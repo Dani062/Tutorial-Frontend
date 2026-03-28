@@ -1,0 +1,479 @@
+
+<!-- ==============================
+     coloque el js dentro de esta carpeta ya que eetaba teniendo complicaciones
+============================== -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial - El Mundo Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--  ENCABEZADO PRINCIPAL-->
+<header class="hdr">
+    <h1>El Mundo Animal</h1>
+    <p>Descubre los animales más fascinantes del planeta: sus hábitats, características y curiosidades</p>
+    <div class="hdr-patas">🐾 🐾 🐾 🐾 🐾</div>
+</header>
+
+<!-- NAVEGACIÓN - LISTA ORDENADA -->
+<nav class="nav">
+    <div class="nav-inner">
+        <span class="nav-label">Contenido:</span>
+        <ol class="nav-lista">
+            <li><a href="#leon">El León</a></li>
+            <li><a href="#delfin">El Delfín</a></li>
+            <li><a href="#aguila">El Águila</a></li>
+            <li><a href="#elefante">El Elefante</a></li>
+            <li><a href="#pulpo">El Pulpo</a></li>
+            <li><a href="#abeja">La Abeja</a></li>
+        </ol>
+    </div>
+</nav>
+
+<!-- INTRODUCCIÓN -->
+<section class="intro">
+    <p>El reino animal es uno de los más diversos y fascinantes de la naturaleza. Desde las profundidades del océano hasta las cimas más altas, los animales han desarrollado increíbles adaptaciones para sobrevivir. En este tutorial conocerás <strong>6 especies extraordinarias</strong> y sus secretos más sorprendentes.</p>
+</section>
+
+<!-- SECCIONES DE ANIMALES-->
+<main class="temas">
+
+    <!-- 1. LEÓN  -->
+    <article id="leon" class="card">
+        <div class="card-head h1">
+            <span class="num">01</span>
+            <div>
+                <h2>El León</h2>
+                <span class="sub">Panthera leo · El rey de la sabana</span>
+            </div>
+        </div>
+        <div class="card-body">
+            <figure class="img-col">
+                <img src="imagenes/leon.jpg" alt="Fotografía de un León africano" class="foto"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="placeholder p-leon">
+                    <span>🦁</span>
+                    <span>León</span>
+                </div>
+                <figcaption>León africano — Panthera leo</figcaption>
+            </figure>
+            <div class="txt">
+                <p>El <strong>León</strong> es el segundo felino más grande del mundo y el único que vive en grupos sociales llamados <strong>manadas</strong>. Es conocido como el "Rey de la Sabana" por su majestuosidad y poder.</p>
+                <h3>Características principales</h3>
+                <ul>
+                    <li><strong>Hábitat:</strong> Sabanas y praderas del África subsahariana</li>
+                    <li><strong>Peso:</strong> Los machos pesan entre 150 y 250 kg</li>
+                    <li><strong>Esperanza de vida:</strong> 10-14 años en estado salvaje</li>
+                    <li><strong>Alimentación:</strong> Carnívoro — caza cebras, ñus y búfalos</li>
+                    <li><strong>Velocidad:</strong> Puede alcanzar hasta 80 km/h en distancias cortas</li>
+                    <li><strong>Estado:</strong> Vulnerable según la UICN</li>
+                </ul>
+                <div class="dato">
+                    <span class="dato-ico">💡</span>
+                    <p><strong>¿Sabías que?</strong> El rugido de un león puede escucharse a <strong>8 km de distancia</strong>. Los leones son los únicos felinos que rugen en coro como grupo.</p>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- 2. DELFÍN  -->
+    <article id="delfin" class="card">
+        <div class="card-head h2">
+            <span class="num">02</span>
+            <div>
+                <h2>El Delfín</h2>
+                <span class="sub">Delphinus delphis · El genio del océano</span>
+            </div>
+        </div>
+        <div class="card-body">
+            <figure class="img-col">
+                <img src="imagenes/delfin.jpg" alt="Fotografía de un Delfín" class="foto"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="placeholder p-delfin">
+                    <span>🐬</span>
+                    <span>Delfín</span>
+                </div>
+                <figcaption>Delfín común — Delphinus delphis</figcaption>
+            </figure>
+            <div class="txt">
+                <p>El <strong>Delfín</strong> es uno de los mamíferos más inteligentes del planeta. Vive en los océanos de todo el mundo y es conocido por su <strong>ecolocación</strong>, comportamiento social y su increíble capacidad de aprendizaje.</p>
+                <h3>Características principales</h3>
+                <ul>
+                    <li><strong>Hábitat:</strong> Océanos y mares templados y tropicales</li>
+                    <li><strong>Peso:</strong> Entre 100 y 200 kg según la especie</li>
+                    <li><strong>Esperanza de vida:</strong> 20-25 años en libertad</li>
+                    <li><strong>Alimentación:</strong> Peces, calamares y crustáceos</li>
+                    <li><strong>Velocidad:</strong> Nadan a hasta 55 km/h</li>
+                    <li><strong>Inteligencia:</strong> Se reconocen en el espejo</li>
+                </ul>
+                <div class="dato">
+                    <span class="dato-ico">💡</span>
+                    <p><strong>¿Sabías que?</strong> Los delfines duermen con <strong>la mitad del cerebro activa</strong> para poder seguir respirando y vigilar el entorno mientras descansan.</p>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- 3. ÁGUILA  -->
+    <article id="aguila" class="card">
+        <div class="card-head h3">
+            <span class="num">03</span>
+            <div>
+                <h2>El Águila</h2>
+                <span class="sub">Aquila chrysaetos · Señora del cielo</span>
+            </div>
+        </div>
+        <div class="card-body">
+            <figure class="img-col">
+                <img src="imagenes/aguila.jpg" alt="Fotografía de un Águila Real" class="foto"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="placeholder p-aguila">
+                    <span>🦅</span>
+                    <span>Águila</span>
+                </div>
+                <figcaption>Águila Real — Aquila chrysaetos</figcaption>
+            </figure>
+            <div class="txt">
+                <p>El <strong>Águila Real</strong> es una de las aves rapaces más poderosas del mundo. Con una visión hasta <strong>8 veces más aguda</strong> que la humana, domina los cielos de montañas y praderas en todo el hemisferio norte.</p>
+                <h3>Características principales</h3>
+                <ul>
+                    <li><strong>Hábitat:</strong> Montañas, acantilados y praderas abiertas</li>
+                    <li><strong>Envergadura:</strong> Hasta 2.2 metros de ala a ala</li>
+                    <li><strong>Esperanza de vida:</strong> Hasta 30 años en libertad</li>
+                    <li><strong>Alimentación:</strong> Liebres, conejos, pequeños mamíferos</li>
+                    <li><strong>Velocidad:</strong> Hasta 320 km/h en picado</li>
+                    <li><strong>Estado:</strong> Preocupación menor (poblaciones estables)</li>
+                </ul>
+                <div class="dato">
+                    <span class="dato-ico">💡</span>
+                    <p><strong>¿Sabías que?</strong> El águila puede ver a una liebre desde <strong>3 km de altura</strong>. Sus ojos ocupan casi el mismo espacio en el cráneo que su cerebro.</p>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!--  4. ELEFANTE  -->
+    <article id="elefante" class="card">
+        <div class="card-head h4">
+            <span class="num">04</span>
+            <div>
+                <h2>El Elefante</h2>
+                <span class="sub">Loxodonta africana · El gigante gentil</span>
+            </div>
+        </div>
+        <div class="card-body">
+            <figure class="img-col">
+                <img src="imagenes/elefante.jpg" alt="Fotografía de un Elefante africano" class="foto"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="placeholder p-elefante">
+                    <span>🐘</span>
+                    <span>Elefante</span>
+                </div>
+                <figcaption>Elefante africano — Loxodonta africana</figcaption>
+            </figure>
+            <div class="txt">
+                <p>El <strong>Elefante africano</strong> es el animal terrestre más grande del planeta. Es un ser altamente inteligente con una <strong>memoria excepcional</strong>, vida social compleja y profundas emociones, incluyendo el duelo por sus muertos.</p>
+                <h3>Características principales</h3>
+                <ul>
+                    <li><strong>Hábitat:</strong> Sabanas, bosques y pantanos de África</li>
+                    <li><strong>Peso:</strong> Hasta 6.000 kg (machos adultos)</li>
+                    <li><strong>Esperanza de vida:</strong> 60-70 años</li>
+                    <li><strong>Alimentación:</strong> Herbívoro — come hasta 180 kg de plantas al día</li>
+                    <li><strong>Trompa:</strong> Tiene más de 100.000 músculos</li>
+                    <li><strong>Estado:</strong> Vulnerable — amenazado por la caza furtiva</li>
+                </ul>
+                <div class="dato">
+                    <span class="dato-ico">💡</span>
+                    <p><strong>¿Sabías que?</strong> Los elefantes son capaces de reconocer <strong>más de 200 individuos</strong> de su especie y recuerdan fuentes de agua a cientos de kilómetros.</p>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!-- 5. PULPO -->
+    <article id="pulpo" class="card">
+        <div class="card-head h5">
+            <span class="num">05</span>
+            <div>
+                <h2>El Pulpo</h2>
+                <span class="sub">Octopus vulgaris · El maestro del disfraz</span>
+            </div>
+        </div>
+        <div class="card-body">
+            <figure class="img-col">
+                <img src="imagenes/pulpo.jpg" alt="Fotografía de un Pulpo común" class="foto"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="placeholder p-pulpo">
+                    <span>🐙</span>
+                    <span>Pulpo</span>
+                </div>
+                <figcaption>Pulpo común — Octopus vulgaris</figcaption>
+            </figure>
+            <div class="txt">
+                <p>El <strong>Pulpo</strong> es uno de los invertebrados más inteligentes de la Tierra. Tiene <strong>tres corazones, sangre azul</strong> y nueve cerebros: uno central y uno en cada tentáculo. Es un maestro del camuflaje y la resolución de problemas.</p>
+                <h3>Características principales</h3>
+                <ul>
+                    <li><strong>Hábitat:</strong> Océanos de todo el mundo, fondos rocosos</li>
+                    <li><strong>Tamaño:</strong> De 30 cm a 5 metros según la especie</li>
+                    <li><strong>Esperanza de vida:</strong> 1-5 años</li>
+                    <li><strong>Alimentación:</strong> Cangrejos, langostas, peces y moluscos</li>
+                    <li><strong>Defensa:</strong> Tinta, camuflaje y autotomía de brazos</li>
+                    <li><strong>Reproducción:</strong> La hembra muere después de cuidar los huevos</li>
+                </ul>
+                <div class="dato">
+                    <span class="dato-ico">💡</span>
+                    <p><strong>¿Sabías que?</strong> Los pulpos pueden <strong>cambiar de color y textura de piel</strong> en milisegundos y son capaces de abrir frascos y resolver laberintos.</p>
+                </div>
+            </div>
+        </div>
+    </article>
+
+    <!--6. ABEJA  -->
+    <article id="abeja" class="card">
+        <div class="card-head h6">
+            <span class="num">06</span>
+            <div>
+                <h2>La Abeja</h2>
+                <span class="sub">Apis mellifera · La guardiana del ecosistema</span>
+            </div>
+        </div>
+        <div class="card-body">
+            <figure class="img-col">
+                <img src="imagenes/abeja.jpg" alt="Fotografía de una Abeja melífera" class="foto"
+                     onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                <div class="placeholder p-abeja">
+                    <span>🐝</span>
+                    <span>Abeja</span>
+                </div>
+                <figcaption>Abeja melífera — Apis mellifera</figcaption>
+            </figure>
+            <div class="txt">
+                <p>La <strong>Abeja melífera</strong> es uno de los seres vivos más importantes del planeta. Sin las abejas, el <strong>75% de los cultivos alimentarios</strong> del mundo no podría reproducirse. Son las polinizadoras más eficientes de la naturaleza.</p>
+                <h3>Características principales</h3>
+                <ul>
+                    <li><strong>Hábitat:</strong> Todos los continentes excepto la Antártida</li>
+                    <li><strong>Organización:</strong> Colmenas de hasta 80.000 individuos</li>
+                    <li><strong>Esperanza de vida:</strong> Obreras: 6 semanas; Reina: 5 años</li>
+                    <li><strong>Alimentación:</strong> Néctar y polen de flores</li>
+                    <li><strong>Producción:</strong> Una colmena produce hasta 30 kg de miel al año</li>
+                    <li><strong>Estado:</strong> En declive — amenazadas por pesticidas</li>
+                </ul>
+                <div class="dato">
+                    <span class="dato-ico">💡</span>
+                    <p><strong>¿Sabías que?</strong> Las abejas se comunican mediante la <strong>"danza del menéo"</strong>, un sistema que indica a las compañeras la dirección y distancia exacta de una fuente de alimento.</p>
+                </div>
+            </div>
+        </div>
+    </article>
+
+</main>
+
+<!--  QUIZ INTERACTIVO - JAVASCRIPT -->
+<section class="quiz-seccion">
+    <div class="quiz-wrap">
+        <h2>Quiz — ¿Cuánto aprendiste? 🧠</h2>
+        <p class="qdesc">Responde las 6 preguntas sobre los animales del tutorial</p>
+        <div id="qbox"></div>
+        <div class="puntaje" id="pts"></div>
+        <button class="btn-r" id="btnr">Intentar de nuevo</button>
+    </div>
+</section>
+
+<!--  TABLA RESUMEN-->
+<section class="resumen">
+    <h2>Resumen del tutorial</h2>
+    <p class="rsub">Los 6 animales y sus datos más importantes</p>
+    <div class="tabla-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Animal</th>
+                    <th>Hábitat</th>
+                    <th>Estado de conservación</th>
+                    <th>Dato destacado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td><span class="badge bm">León</span></td>
+                    <td>Sabana africana</td>
+                    <td>Vulnerable</td>
+                    <td>Ruge a 8 km de distancia</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td><span class="badge bc">Delfín</span></td>
+                    <td>Océanos y mares</td>
+                    <td>Preocupación menor</td>
+                    <td>Duerme con medio cerebro activo</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td><span class="badge ba">Águila</span></td>
+                    <td>Montañas y praderas</td>
+                    <td>Estable</td>
+                    <td>Ve a 3 km de altura</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td><span class="badge bp">Elefante</span></td>
+                    <td>Sabanas de África</td>
+                    <td>Vulnerable</td>
+                    <td>Reconoce más de 200 individuos</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td><span class="badge bpu">Pulpo</span></td>
+                    <td>Fondos marinos</td>
+                    <td>Preocupación menor</td>
+                    <td>9 cerebros y 3 corazones</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td><span class="badge bav">Abeja</span></td>
+                    <td>Global (exc. Antártida)</td>
+                    <td>En declive</td>
+                    <td>Comunica con la danza del menéo</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- FOOTER-->
+<footer class="footer">
+    <p class="footer-marca">El Mundo Animal</p>
+    <p class="nombre">Daniela Andrea Paez Alvis</p>
+    <p class="ev">Evidencia: GA6-220501096-AA4-EV01</p>
+    <p>Fundamentos en la implementación de componentes Front-End (HTML, CSS, JS)</p>
+    <p class="sena">SENA — Servicio Nacional de Aprendizaje · 2025</p>
+    <p class="copy">&copy; 2025 — Elaborado con HTML5, CSS3 y JavaScript</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+var preguntas = [
+    {
+        pregunta: "¿Cómo se llaman los grupos sociales en los que vive el León?",
+        opciones: ["Tropas", "Manadas", "Bandadas", "Colonias"],
+        correcta: 1
+    },
+    {
+        pregunta: "¿Qué técnica especial usa el Delfín para orientarse bajo el agua?",
+        opciones: ["Visión infrarroja", "Magnetismo", "Ecolocación", "Termolocalización"],
+        correcta: 2
+    },
+    {
+        pregunta: "¿A qué velocidad puede llegar el Águila en picado?",
+        opciones: ["150 km/h", "220 km/h", "320 km/h", "400 km/h"],
+        correcta: 2
+    },
+    {
+        pregunta: "¿Cuántos músculos tiene la trompa del Elefante?",
+        opciones: ["Más de 100.000", "Más de 10.000", "Más de 1.000", "Más de 500"],
+        correcta: 0
+    },
+    {
+        pregunta: "¿Cuántos corazones tiene el Pulpo?",
+        opciones: ["1", "2", "3", "4"],
+        correcta: 2
+    },
+    {
+        pregunta: "¿Cómo se llama el baile con el que las Abejas se comunican?",
+        opciones: ["Danza del néctar", "Danza del menéo", "Danza solar", "Danza floral"],
+        correcta: 1
+    }
+];
+
+var respuestas = new Array(preguntas.length).fill(null);
+
+function renderQuiz() {
+    var contenedor = document.getElementById("qbox");
+    contenedor.innerHTML = "";
+
+    preguntas.forEach(function(q, qi) {
+        var divPregunta = document.createElement("div");
+        divPregunta.className = "pregunta";
+
+        var pTexto = document.createElement("p");
+        pTexto.textContent = (qi + 1) + ". " + q.pregunta;
+        divPregunta.appendChild(pTexto);
+
+        var divOpciones = document.createElement("div");
+        divOpciones.className = "opciones";
+
+        q.opciones.forEach(function(opcion, oi) {
+            var btn = document.createElement("button");
+            btn.className = "opcion";
+            btn.textContent = opcion;
+
+            if (respuestas[qi] !== null) {
+                btn.disabled = true;
+                if (oi === q.correcta) {
+                    btn.classList.add("ok");
+                } else if (oi === respuestas[qi]) {
+                    btn.classList.add("mal");
+                }
+            }
+
+            btn.addEventListener("click", function() {
+                if (respuestas[qi] !== null) return;
+                respuestas[qi] = oi;
+                renderQuiz();
+                verificarFin();
+            });
+
+            divOpciones.appendChild(btn);
+        });
+
+        divPregunta.appendChild(divOpciones);
+        contenedor.appendChild(divPregunta);
+    });
+}
+
+function verificarFin() {
+    var todasRespondidas = respuestas.every(function(r) {
+        return r !== null;
+    });
+    if (!todasRespondidas) return;
+
+    var aciertos = respuestas.filter(function(r, i) {
+        return r === preguntas[i].correcta;
+    }).length;
+
+    var mensaje = "";
+    if (aciertos === 6) {
+        mensaje = "¡Perfecta, Daniela! ¡Eres una experta en animales! 🎉";
+    } else if (aciertos >= 4) {
+        mensaje = "¡Muy bien! " + aciertos + "/6 — ¡Casi perfecto! 🌟";
+    } else if (aciertos >= 2) {
+        mensaje = "¡Bien! " + aciertos + "/6 — Repasa un poco más 👍";
+    } else {
+        mensaje = aciertos + "/6 — ¡Vuelve a leer el tutorial! 📚";
+    }
+
+    var elPuntaje = document.getElementById("pts");
+    elPuntaje.textContent = "Resultado: " + aciertos + " / 6 — " + mensaje;
+    elPuntaje.style.display = "block";
+    document.getElementById("btnr").style.display = "block";
+}
+
+document.getElementById("btnr").addEventListener("click", function() {
+    respuestas = new Array(preguntas.length).fill(null);
+    document.getElementById("pts").style.display = "none";
+    document.getElementById("btnr").style.display = "none";
+    renderQuiz();
+});
+
+renderQuiz();
+</script>
+
+</body>
+</html>
